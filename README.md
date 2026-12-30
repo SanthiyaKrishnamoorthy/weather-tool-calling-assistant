@@ -127,7 +127,7 @@ Example interaction:
 
 ```text
 =======================================================
-       ADHOKAI - WEATHER TOOL-CALLING ASSISTANT
+       WEATHER TOOL-CALLING ASSISTANT
 =======================================================
 
 You: Is it raining in Bengaluru?
@@ -211,8 +211,8 @@ Gemini API rate limits depend on the selected model and account tier. Temporary 
 
 B.E. Computer Science and Engineering
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/SanthiyaKrishnamoorty
 
 ---
 
-Developed as part of the AdhokAI technical assignment.
+
