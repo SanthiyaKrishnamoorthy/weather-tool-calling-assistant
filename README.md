@@ -209,9 +209,7 @@ Gemini API rate limits depend on the selected model and account tier. Temporary 
 
 **Santhiya Krishnamoorthy**
 
-B.E. Computer Science and Engineering
-
-GitHub: https://github.com/SanthiyaKrishnamoorty
+B.E. CSE
 
 ---
 
